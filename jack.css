@@ -32,7 +32,16 @@
  }
 
 
-
+ .img-penguin {
+     position: relative;
+     top: 0;
+     left: auto;
+     right: auto;
+     overflow: hidden;
+     z-index: 100;
+     padding-top: 100px;
+     padding-bottom: 100px;
+ }
 
 
 
@@ -85,6 +94,9 @@
      min-height: 200px;
  }
 
+
+
+
  .text-overlay2 {
      position: absolute;
      z-index: 100;
@@ -112,7 +124,15 @@
  .container. {
 
  }
+ 
+ 
+ .specialcontainer. {
+     padding-top: 1000px;
+     padding-bottom: 1000px;
 
+ }
+ 
+ 
  .footer {
      background: #FFFFFF;
      height: 70px;
